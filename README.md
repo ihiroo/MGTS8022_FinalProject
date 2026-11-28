@@ -34,5 +34,3 @@ python3 run_experiments.py
 | [results/validation.txt](results/validation.txt) | 各类核验通过的实例数，包括固定到达时点的子集枚举交叉核验。 |
 
 在 `instances.csv` 中，各策略的 `cost` 是期望加权流动时间成本，`ordinary_C` 是普通任务的平均完工时刻，`urgent_wait` 是紧急订单实际到达时的平均开工等待，`idle` 是期望主动空闲时间。`seq_pct` 和 `idle_pct` 分别对应排序收益（WSPT 减 ND-OPT）与等待收益（ND-OPT 减 DP-OPT），两者都除以 WSPT 成本。`rollout_gap_pct` 是 Rollout 与 DP-OPT 的成本差除以 DP-OPT 成本。
-
-若在原课程项目中编译报告，可在上一级目录运行 `latexmk -xelatex "main (5).tex"`。在 Overleaf 上选用 XeLaTeX，并保留 `Reference.bib` 与 `experiments/results/` 的相对路径。
