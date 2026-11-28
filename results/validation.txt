@@ -1,0 +1,6 @@
+one_job_fixed: 240 passed
+one_job_discrete: 72 passed
+no_arrival_or_after_completion: 2 passed
+two_job_switch: 103 passed
+paired_instances: 1440 passed
+prefix_in_paired_instances: 480 passed
